@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="8" fill="#0f1b3d"/>
+  <text x="24" y="20" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="bold" fill="#c9a84c">RPS</text>
+  <path d="M14 26 L24 22 L34 26 L24 30 Z" fill="#7b1e3a"/>
+  <rect x="22" y="30" width="4" height="6" fill="#c9a84c"/>
+  <rect x="16" y="36" width="16" height="2" rx="1" fill="#c9a84c" opacity="0.6"/>
+</svg>
